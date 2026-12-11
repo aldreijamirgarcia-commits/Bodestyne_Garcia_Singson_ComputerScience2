@@ -1,7 +1,7 @@
 # 📌 Project Proposal (Draft)
 
 ## 📝 Project Title  
-*Enter your initial project title here.*  
+*ATTENDIFY: Student Attendance Insights Dashboard*  
 
 ---
 
