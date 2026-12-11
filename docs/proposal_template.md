@@ -8,6 +8,7 @@
 ## 🔍 Problem Statement  
 Teachers and school staff often have a hard time quickly understanding student attendance patterns. Looking at attendance records one by one takes a lot of time, especially when there are many students.
 This project will solve that problem by creating a simple program that reads attendance data from a JSON file and shows clear, useful information, such as people who are often late, who has many absences, and overall class attendance summary.  
+(Program will use attendance.json
 
 ---
 
