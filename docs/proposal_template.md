@@ -25,22 +25,25 @@ We have provided **2 starter ideas** for each dataset — you must design **at l
 - Feature 1: *Student Identifier - Identifies students by their ID number.*  
 - Feature 2: *Categorizer - Categorizes the type of offense.*  
 - Feature 3: *Attendance Tracker - Stores the attendance data/status*  
-- Feature 4: *(Your own idea)*  
-- Feature 5: *(Your own idea)*  
+- Feature 4: *Reasoning - Gives students the opportunity to explain why the offense happened.*  
+- Feature 5: *Count Lates / Absent – Show how many times each student was late / absent.*  
 
-*(You may add more features if you like.)*  
 
 ---
 
 ## ⌨️ Planned Inputs and Outputs  
 
 - **Inputs**  
-  - What kind of data will the user provide (if any)?  
-  - Example: student ID, date range, product name  
+  - User chooses a number from the menu
+  - Student ID
+  - Date
+  - Reason of offence (if made one)
 
 - **Outputs**  
-  - What kind of results will your program display?  
-  - Example: class averages, top products, weather summary  
+  - List of all students
+  - Attendance history of a specific student
+  - Number of absences / lates per student
+  - Attendance records for a chosen date
 
 ---
 
@@ -48,21 +51,38 @@ We have provided **2 starter ideas** for each dataset — you must design **at l
 Describe your program’s logic:  
 
 ### Pseudocode  
-Write your steps in plain English. Example:  
-Load JSON file
-Display menu of features
-If user chooses "1", compute average grade per student
-If user chooses "2", list all borrowed books
-Repeat until user exits program
+1. Load the attendance.json file
+2. Show a menu with options:
+   1 - View One Student's Attendance
+   2 - Count Absences
+   3 - Display Reason (Absence)
+   4 - Count Lates
+   5 - Display Reason (Late)
+   0 - Exit
+4. Get the user's choice
+5. Perform the chosen action
+6. Repeat until the user chooses Exit
 
 
 ### Flowchart  
-Attach or draw a flowchart showing how the program will work.  
-
----
+[Start]
+    ↓
+[Load attendance.json]
+    ↓
+[Show Menu]
+    ↓
+[Get User Choice]
+    ↓
+{Is choice 0?}
+   Yes → [End]
+   No  → [Run selected feature]
+                   ↓
+             [Show Result]
+                   ↓
+             [Back to Menu]
 
 ## 📂 GitHub Repository Link  
 Paste your GitHub repository link here:  
-`https://github.com/username/project-proposal`  
+`https://github.com/aldreijamirgarcia-commits/Bodestyne_Garcia_Singson_ComputerScience2`  
 
 ---
