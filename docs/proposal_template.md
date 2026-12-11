@@ -51,35 +51,21 @@ We have provided **2 starter ideas** for each dataset — you must design **at l
 Describe your program’s logic:  
 
 ### Pseudocode  
-1. Load the attendance.json file
+1. Load the attendance.json file -
 2. Show a menu with options:
-   1 - View One Student's Attendance
-   2 - Count Absences
-   3 - Display Reason (Absence)
-   4 - Count Lates
-   5 - Display Reason (Late)
-   0 - Exit
-4. Get the user's choice
-5. Perform the chosen action
-6. Repeat until the user chooses Exit
+   1 - View One Student's Attendance,
+   2 - Count Absences,
+   3 - Display Reason (Absence),
+   4 - Count Lates,
+   5 - Display Reason (Late),
+   0 - Exit -
+3. Get the user's choice -
+4. Perform the chosen action -
+5. Repeat until the user chooses Exit
 
 
 ### Flowchart  
-[Start]
-    ↓
-[Load attendance.json]
-    ↓
-[Show Menu]
-    ↓
-[Get User Choice]
-    ↓
-{Is choice 0?}
-   Yes → [End]
-   No  → [Run selected feature]
-                   ↓
-             [Show Result]
-                   ↓
-             [Back to Menu]
+[Start] > [Load attendance.json] > [Show Menu] > [Get User Choice] > {Is choice 0?} > (Yes > [End]) or (No  > [Run selected feature] > [Show Result] > [Back to Menu])
 
 ## 📂 GitHub Repository Link  
 Paste your GitHub repository link here:  
