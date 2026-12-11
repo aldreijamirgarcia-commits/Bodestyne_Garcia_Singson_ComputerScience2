@@ -1,15 +1,13 @@
 # 📌 Project Proposal (Draft)
 
 ## 📝 Project Title  
-*ATTENDIFY: Student Attendance Insights Dashboard*  
+*ATTENDIFY: An attendance software*  
 
 ---
 
 ## 🔍 Problem Statement  
-What real-world problem does your project want to solve?  
-- Describe the issue or need you identified.  
-- Explain why this problem is relevant and worth solving.  
-- Relate the problem to the dataset you selected (e.g., hospital, ecommerce, students, etc.).  
+Teachers and school staff often have a hard time quickly understanding student attendance patterns. Looking at attendance records one by one takes a lot of time, especially when there are many students.
+This project will solve that problem by creating a simple program that reads attendance data from a JSON file and shows clear, useful information — such as who is often late, who has many absences, and overall class attendance summary.  
 
 ---
 
